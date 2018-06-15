@@ -1,10 +1,10 @@
-The following contains information about the released and upcoming Juhta.NET releases.
+The following contains information about the released and upcoming versions of Juhta.NET.
 
 ## Released Versions
 
 No releases so far.
 
-## Upcoming Releases
+## Upcoming Versions
 
 | Version              | Schedule | What's New
 |----------------------|----------|-----------
