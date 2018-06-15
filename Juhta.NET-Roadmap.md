@@ -1,5 +1,3 @@
-# Juhta.NET Roadmap
-
 The following contains information about the released and upcoming Juhta.NET releases.
 
 ## Released Versions
